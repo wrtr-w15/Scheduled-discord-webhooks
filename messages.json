@@ -1,0 +1,52 @@
+[
+  {
+    "id": "AfinaDAO Stream",
+    "enabled": false,
+    "cron": "0 9 * * 2,4",
+    "webhookRef": "WEBHOOK_AFINADAO",
+    "message": {
+      "embeds": [
+        {
+          "title": "AfinaDAO Информация",
+          "description": "**Сегодня пройдет стрим сообщества <@&1454220122351993107> в 21:00 по Киеву !**\n\nДля участников доступна **[форма](https://docs.google.com/forms/d/e/1FAIpQLSdN9z-cGgTCdJir_fXhdX7YdkvgVDyZwZTgHqA0UiGNIwkjLA/viewform?usp=dialog)** в которую вы можете задать вопрос.\n**Оставляйте вопросы — команда ответит на созвонапх.**\n\n**<:camerasc:1471164561947103431> Записи будут доступны после завершения созвона в [Notion](https://www.notion.so/2d554db55f768044b6e6f1db25b8fada?source=copy_link).**\n\nЕсли хотите, чтобы мы разобрали тему, но не можете быть на созвоне — просто задайте вопрос в форме и потом посмотрите запись.\n\n",
+          "color": 15828239,
+          "footer": {
+            "text": "AfinaDAO - Официальное сообщество Afina"
+          },
+          "image": {
+            "url": "https://cdn.discordapp.com/attachments/1469078749395026011/1471166031446675727/stream_anounce.png?ex=698df1a2&is=698ca022&hm=69f7089f74a92d23cea861d02d8372e8192ec1eba7eb5c44ff351b631325f81a"
+          }
+        }
+      ],
+      "components": [
+        {
+          "type": 1,
+          "components": [
+            {
+              "type": 2,
+              "style": 5,
+              "label": "AfinaDAO",
+              "emoji": {
+                "id": "1471166784781549642",
+                "name": "AfinaDAO",
+                "animated": false
+              },
+              "url": "https://afinadao.com/private-community"
+            },
+            {
+              "type": 2,
+              "style": 5,
+              "label": "ProxyWing (−15%) code afinadao",
+              "emoji": {
+                "id": "1471167106874605641",
+                "name": "ProxyWings",
+                "animated": false
+              },
+              "url": "https://dashboard.proxywing.com/billing/aff.php?aff=1613"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

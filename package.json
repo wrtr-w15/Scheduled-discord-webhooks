@@ -1,0 +1,21 @@
+{
+  "name": "scheduled-discord-webhooks",
+  "version": "1.0.0",
+  "description": "Cron-based Discord webhook message scheduler",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "tui": "node cli/tui.js",
+    "manage": "node cli/tui.js",
+    "list": "node cli/manage.js list",
+    "prepare": "git config core.hooksPath .githooks && chmod +x .githooks/pre-commit"
+  },
+  "dependencies": {
+    "@inquirer/confirm": "^6.0.10",
+    "@inquirer/input": "^5.0.10",
+    "@inquirer/select": "^5.1.2",
+    "dotenv": "^16.0.0",
+    "node-cron": "^3.0.0"
+  }
+}

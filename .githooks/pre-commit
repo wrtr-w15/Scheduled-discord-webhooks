@@ -1,0 +1,21 @@
+#!/bin/sh
+# Prevent .env from being committed
+
+if git diff --cached --name-only | grep -qE "^\.env$"; then
+  echo ""
+  echo "  BLOCKED: .env is staged for commit!"
+  echo "  This file contains secret webhook URLs and must never be committed."
+  echo "  Remove it from staging: git reset HEAD .env"
+  echo ""
+  exit 1
+fi
+
+# Prevent real Discord webhook URLs from leaking into any staged file
+if git diff --cached | grep -qE "https://discord\.com/api/webhooks/[0-9]+/[A-Za-z0-9_-]{60,}"; then
+  echo ""
+  echo "  BLOCKED: A Discord webhook URL was detected in staged changes!"
+  echo "  Check your staged files and remove the URL before committing."
+  echo "  Hint: git diff --cached | grep discord"
+  echo ""
+  exit 1
+fi
